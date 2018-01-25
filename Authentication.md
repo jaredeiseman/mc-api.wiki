@@ -1,4 +1,3 @@
-# Authentication
 ## Strategy
 App uses JWT token based authentication. It combines djangorest-jwt and djoser to populate necessary auth endpoints.
 
