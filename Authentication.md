@@ -19,4 +19,5 @@ All details for necessary params for the following endpoints are accessible from
 | /auth/users/activate/ | POST | Use this endpoint to activate user account. |
 | /auth/users/create/ | POST | Use this endpoint to register new user. |
 | /auth/users/delete/ | POST* | Use this endpoint to remove actually authenticated user |
+
 `*` Denotes that authentication is required to access this endpoint
